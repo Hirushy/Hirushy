@@ -44,8 +44,7 @@ I thrive in collaborative environments and enjoy solving complex problems with e
 ---
 
 ## Contact
-- Email: [hiruship760@gmail.com](mailto:hiruship760@gmail.com)  
-- LinkedIn: [linkedin.com/in/hirushi](https://linkedin.com/in/hirushi)  
+- Email: [hiruship760@gmail.com](mailto:hiruship760@gmail.com)   
 - Instagram: [instagram.com/h.irushy](https://instagram.com/h.irushy)  
 
 ---
